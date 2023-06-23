@@ -34,6 +34,3 @@ hotfix : 출시 버전에서 발생한 버그를 수정 하는 브랜치
 
 <br>
 
-## 📌 Reference
-- [우아한형제들 기술블로그: 우린 Git-flow를 사용하고 있어요](https://techblog.woowahan.com/2553/)
-- [GitHub의 Merge, Squash and Merge, Rebase and Merge 정확히 이해하기](https://meetup.nhncloud.com/posts/122)
